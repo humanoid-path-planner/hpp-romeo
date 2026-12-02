@@ -149,7 +149,6 @@ while not res:
 # robot.setCurrentConfig(q)
 # q = robot.getRightHandOpenConfig()
 
-full_time
 r(q)
 
 
@@ -161,7 +160,7 @@ average_timer = 0
 average_full_timer = 0
 timer = []
 full_timer = []
-for i in range(0, 10):
+for i in range(10):
     q_tmp = robot.shootRandomConfig()
 
     res, q, error, time = ps.applyConstraints(q_tmp)
@@ -188,7 +187,7 @@ average_full_timer = 0
 timer = []
 full_timer = []
 q_tmp = q_init
-for i in range(0, 10):
+for i in range(10):
     q_tmp[10] += random.uniform(0, 1.5)
 
     res, q, error, time = ps.applyConstraints(q_tmp)
@@ -204,8 +203,6 @@ for i in range(0, 10):
 
 average_timer = average_timer / 10
 average_full_timer = average_full_timer / 10
-average_timer
-average_full_timer
 
 
 ###################################################

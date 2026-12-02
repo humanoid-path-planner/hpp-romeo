@@ -167,11 +167,9 @@ class Robot(Parent):
         return q
 
     def getJointDofValue(self, jointName):
-        i = 0
-        for n in self.jointNames:
+        for i, n in enumerate(self.jointNames):
             if n == jointName:
                 return self.getCurrentConfig()[i + 3]
-            i += 1
 
     def getHandConfig(self, side, conf):
         q = []
