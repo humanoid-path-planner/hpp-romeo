@@ -149,7 +149,6 @@ while not res:
 # robot.setCurrentConfig(q)
 # q = robot.getRightHandOpenConfig()
 
-full_time
 r(q)
 
 
@@ -204,8 +203,6 @@ for i in range(10):
 
 average_timer = average_timer / 10
 average_full_timer = average_full_timer / 10
-average_timer
-average_full_timer
 
 
 ###################################################
